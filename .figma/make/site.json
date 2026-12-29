@@ -1,0 +1,11 @@
+{
+  "description": "Explore handcrafted layered tiramisu in an immersive 3D showcase, customise every layer and build your own jar, with prices in Indian rupees.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  },
+  "title": "TiraMuse \u2014 Handcrafted Layered Tiramisu Atelier"
+}
